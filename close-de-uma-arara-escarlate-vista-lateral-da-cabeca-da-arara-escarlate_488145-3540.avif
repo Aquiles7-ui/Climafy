@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0,maximum-scale=1.0">
+    <title>Sobre Nos</title>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/sobre.css">
+
+</head>
+
+<body background="../images/floresta.jpeg">
+
+    <div class="header-content">
+        <header class="header">
+            <img src="../images/logoclimafyalt.png" alt="Climafy">
+            <nav class="navbar">
+                <a href="../index.html">HOME</a>
+                <a href="../pages/instituicoes.html" target="_self">INSTITUIÇÕES</a>
+                <a href="../pages/trabalho.html" target="_self">TRABALHO</a>
+                <a href="../pages/noticias.html" target="_self">NOTÍCIAS</a>
+                <a href="../pages/doacoes.html" target="_self">DOAÇÕES</a>
+                <a href="../pages/sobre.html" target="_self">SOBRE</a>
+            </nav>
+            <button class="btn_promo" type="button"> 
+                <a href="../pages/landing.html"><span class="promotion">PROMOÇÃO</span></a>
+            </button>
+        </header>
+    </div>
+
+    <section class="imagens">
+
+    </section>
+
+    <h2 style="text-align: center;"></h2>
+
+    <div class="carousel">
+        <div class="slides">
+            <div class="slide">
+                <img src="../images/Aquiles.jpeg" style="width: 400px; height: 400px;" alt="Foto Aquiles">
+                <div class="caption">Aquiles Miqueias Freitas Teixeira</div>
+            </div>
+            <div class="slide">
+                <img src="../images/Arthur.jpeg" style="width: 400px; height: auto;" alt="Foto Arthur">
+                <div class="caption">Arthur Marques Viglioni</div>
+            </div>
+            <div class="slide">
+                <img src="../images/bruno.jpeg" style="width: 400px; height: auto;" alt="Foto Bruno">
+                <div class="caption">Bruno Melo Guimarães</div>
+            </div>
+            <div class="slide">
+                <img src="../images/Isabela.jpeg" style="width: 400px; height: auto;" alt="Foto Isabela">
+                <div class="caption">Isabela Soares Faleiro Cancio Cruz</div>
+            </div>
+            <div class="slide">
+                <img src="../images/Lucas.jpeg" style="width: 400px; height: auto;" alt="Foto Lucas">
+                <div class="caption">Lucas Henrique de Souza e Sá </div>
+            </div>
+        </div>
+        <div class="buttons">
+            <button onclick="prevSlide()">&#10094;</button>
+            <button onclick="nextSlide()">&#10095;</button>
+        </div>
+    </div>
+
+    <script>
+        let currentIndex = 0;
+        const slides = document.querySelector('.slides');
+        const totalSlides = document.querySelectorAll('.slide').length;
+
+        function showSlide(index) {
+            const newTranslateX = -index * 100;
+            slides.style.transform = `translateX(${newTranslateX}%)`;
+        }
+
+        function nextSlide() {
+            currentIndex = (currentIndex + 1) % totalSlides;
+            showSlide(currentIndex);
+        }
+
+        function prevSlide() {
+            currentIndex = (currentIndex - 1 + totalSlides) % totalSlides;
+            showSlide(currentIndex);
+        }
+
+        // Auto avanço opcional
+        setInterval(nextSlide, 6000);
+    </script>
+
+    <br>
+    <br>
+    <br>
+    <br>
+
+    <h1>PROJETO ACADÊMICO DA FUNDAÇÃO MINEIRA DE EDUCAÇÃO E CULTURA (FUMEC)</h1>
+
+</body>
+
+</html>

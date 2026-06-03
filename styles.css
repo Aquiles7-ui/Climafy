@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+    <title>Doações</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/doacoes.css">
+</head>
+
+<body>
+    <header class="header">
+        <img src="../images/logoclimafyalt.png" alt="Climafy">
+        <nav class="navbar">
+            <a href="../index.html">HOME</a>
+            <a href="../pages/instituicoes.html" target="_self">INSTITUIÇÕES</a>
+            <a href="../pages/trabalho.html" target="_self">TRABALHO</a>
+            <a href="../pages/noticias.html" target="_self">NOTÍCIAS</a>
+            <a href="../pages/doacoes.html" target="_self">DOAÇÕES</a>
+            <a href="../pages/sobre.html">SOBRE</a>
+        </nav>
+        <button class="btn_promo" type="button"> 
+            <a href="../pages/landing.html"><span class="promotion">PROMOÇÃO</span></a>
+        </button>
+    </header>
+    
+    <section class="doacoes-inicio">
+        <div class="doacoes-texto">
+            <h2>Sua ajuda faz a diferença</h2>
+            <p>A <b>Climafy</b> atua na preservação do meio ambiente, protegendo florestas, rios, oceanos e a vida selvagem
+                ameaçada. Lutamos por um planeta mais saudável para as futuras gerações e acreditamos que cada pessoa
+                pode ser parte dessa transformação.</p>
+        </div>
+    </section>
+    
+    <section class="impacto">
+        <div class="impacto-content">
+            <h2>Seu Impacto</h2>
+            <div class="linha"></div>
+            <p>Ajuda na proteção do meio ambiente</p>
+        </div>
+        <div class="impacto-grid">
+            <div class="grid-caixas">
+                <h3>Recuperação Florestal</h3>
+                <p>Restauramos áreas desmatadas e plantamos árvores nativas para recuperar ecossistemas perdidos.</p>
+            </div>
+            <div class="grid-caixas">
+                <h3>Proteção da Vida Selvagem</h3>
+                <p>Protegemos espécies ameaçadas e seus habitats naturais através de programas de conservação.</p>
+            </div>
+            <div class="grid-caixas">
+                <h3>Educação Ambiental</h3>
+                <p>Promovemos consciência ambiental em comunidades através de programas educativos.</p>
+            </div>
+        </div>
+    </section>
+    <section class="doacoes-valores">
+        <div class="valores-content">
+            <h2>Escolha seu Valor</h2>
+            <div class="linha"></div>
+            <p>Cada contribuição faz a diferença para o meio ambiente</p>
+        </div>
+        <div class="valores-grid">
+            <div class="card-valor">
+                <h3>R$ 25</h3>
+                <div class="valor-beneficios">
+                    <p>Plantio de 2 árvores nativas</p>
+                    <p>Compensação de 1 tonelada de CO₂</p>
+                </div>
+                <button class="btn-valor">Doar R$ 25</button>
+            </div>
+            
+            <div class="card-valor">
+                <h3>R$ 50</h3>
+                <div class="valor-beneficios">
+                    <p>Plantio de 5 árvores nativas</p>
+                    <p>Compensação de 2 toneladas de CO₂</p>
+                    <p>Certificado digital personalizado</p>
+                </div>
+                <button class="btn-valor">Doar R$ 50</button>
+            </div>
+            
+            <div class="card-valor">
+                <h3>R$ 100</h3>
+                <div class="valor-beneficios">
+                    <p>Plantio de 10 árvores nativas</p>
+                    <p>Compensação de 4 toneladas de CO₂</p>
+                    <p>Certificado personalizado</p>
+                    <p>Foto do plantio</p>
+                </div>
+                <button class="btn-valor">Doar R$ 100</button>
+            </div>
+            
+            <div class="card-valor">
+                <h3>Outro Valor</h3>
+                <div class="valor-beneficios">
+                    <p>Defina o valor que deseja contribuir</p>
+                    <p>Benefícios proporcionais</p>
+                </div>
+                <button class="btn-valor">Escolher Valor</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal do Formulário de Doação -->
+    <div id="modal-doacao" class="modal-overlay">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Complete sua Doação</h2>
+                <span class="modal-close">&times;</span>
+            </div>
+            
+            <form class="form-doacao" id="form-doacao">
+                <div class="form-section">
+                    <h3>Valor da Doação</h3>
+                    <div class="valor-selecionado">
+                        <span class="valor-display" id="valor-display">R$ 0</span>
+                        <button type="button" class="btn-alterar-valor">Alterar Valor</button>
+                    </div>
+                    
+                    <div class="valor-personalizado" id="valor-personalizado" style="display: none;">
+                        <label for="valor-custom">Digite o valor desejado:</label>
+                        <input type="number" id="valor-custom" min="10" placeholder="Ex: 75" />
+                        <button type="button" class="btn-confirmar-valor">Confirmar</button>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3>Dados Pessoais</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="nome">Nome Completo *</label>
+                            <input type="text" id="nome" name="nome" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-mail *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="telefone">Telefone</label>
+                            <input type="tel" id="telefone" name="telefone" placeholder="(11) 99999-9999">
+                        </div>
+                        <div class="form-group">
+                            <label for="cpf">CPF *</label>
+                            <input type="text" id="cpf" name="cpf" placeholder="000.000.000-00" required>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3>Forma de Pagamento</h3>
+                    <div class="pagamento-opcoes">
+                        <label class="opcao-pagamento">
+                            <input type="radio" name="pagamento" value="cartao" checked>
+                            <span class="opcao-text">💳 Cartão de Crédito</span>
+                        </label>
+                        <label class="opcao-pagamento">
+                            <input type="radio" name="pagamento" value="pix">
+                            <span class="opcao-text">📱 PIX</span>
+                        </label>
+                        <label class="opcao-pagamento">
+                            <input type="radio" name="pagamento" value="boleto">
+                            <span class="opcao-text">🧾 Boleto Bancário</span>
+                        </label>
+                    </div>
+
+                    <div class="dados-cartao" id="dados-cartao">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="numero-cartao">Número do Cartão *</label>
+                                <input type="text" id="numero-cartao" placeholder="0000 0000 0000 0000">
+                            </div>
+                            <div class="form-group">
+                                <label for="nome-cartao">Nome no Cartão *</label>
+                                <input type="text" id="nome-cartao" placeholder="Como está no cartão">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="validade">Validade *</label>
+                                <input type="text" id="validade" placeholder="MM/AA">
+                            </div>
+                            <div class="form-group">
+                                <label for="cvv">CVV *</label>
+                                <input type="text" id="cvv" placeholder="123" maxlength="3">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <label class="checkbox-container">
+                        <input type="checkbox" id="termos" required>
+                        <span class="checkmark"></span>
+                        Aceito os <a href="#" target="_blank">termos e condições</a> e autorizo o processamento dos meus dados
+                    </label>
+                    
+                    <label class="checkbox-container">
+                        <input type="checkbox" id="newsletter">
+                        <span class="checkmark"></span>
+                        Quero receber novidades e relatórios de impacto por e-mail
+                    </label>
+                </div>
+
+                <div class="form-actions">
+                    <button type="button" class="btn-cancelar">Cancelar</button>
+                    <button type="submit" class="btn-doar">Finalizar Doação</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="../scripts.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,203 @@
+document.addEventListener("DOMContentLoaded", function () {
+    const buttons = document.querySelectorAll(".btn_map");
+    const iframe = document.getElementById("search");
+
+    buttons.forEach(button => {
+        button.addEventListener("click", () => {
+            const location = button.getAttribute("data-location");
+            if (location) {
+                iframe.src = location;
+            }
+        });
+    });
+});
+// Funcionalidade do Modal de Doação
+const modal = document.getElementById('modal-doacao');
+const valoresBtns = document.querySelectorAll('.btn-valor');
+const modalClose = document.querySelector('.modal-close');
+const btnCancelar = document.querySelector('.btn-cancelar');
+const valorDisplay = document.getElementById('valor-display');
+const btnAlterarValor = document.querySelector('.btn-alterar-valor');
+const valorPersonalizado = document.getElementById('valor-personalizado');
+const valorCustom = document.getElementById('valor-custom');
+const btnConfirmarValor = document.querySelector('.btn-confirmar-valor');
+const formDoacao = document.getElementById('form-doacao');
+const pagamentoOpcoes = document.querySelectorAll('input[name="pagamento"]');
+const dadosCartao = document.getElementById('dados-cartao');
+
+let valorSelecionado = 0;
+
+// Abrir modal ao clicar nos botões de valor
+if (valoresBtns) {
+    valoresBtns.forEach(btn => {
+        btn.addEventListener('click', function() {
+            const cardValor = this.closest('.card-valor');
+            const h3 = cardValor.querySelector('h3');
+            const valorTexto = h3.textContent;
+            
+            if (valorTexto.includes('Outro')) {
+                valorSelecionado = 0;
+                valorDisplay.textContent = 'R$ 0';
+            } else {
+                const valor = valorTexto.replace('R$ ', '').replace(',', '');
+                valorSelecionado = parseInt(valor);
+                valorDisplay.textContent = `R$ ${valorSelecionado}`;
+            }
+            
+            modal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        });
+    });
+}
+
+// Fechar modal
+function fecharModal() {
+    if (modal) {
+        modal.classList.remove('active');
+        document.body.style.overflow = 'auto';
+        if (valorPersonalizado) {
+            valorPersonalizado.style.display = 'none';
+        }
+    }
+}
+
+if (modalClose) {
+    modalClose.addEventListener('click', fecharModal);
+}
+
+if (btnCancelar) {
+    btnCancelar.addEventListener('click', fecharModal);
+}
+
+// Fechar modal clicando fora
+if (modal) {
+    modal.addEventListener('click', function(e) {
+        if (e.target === modal) {
+            fecharModal();
+        }
+    });
+}
+
+// Alterar valor
+if (btnAlterarValor) {
+    btnAlterarValor.addEventListener('click', function() {
+        if (valorPersonalizado.style.display === 'none') {
+            valorPersonalizado.style.display = 'block';
+            valorCustom.focus();
+        } else {
+            valorPersonalizado.style.display = 'none';
+        }
+    });
+}
+
+// Confirmar novo valor
+if (btnConfirmarValor) {
+    btnConfirmarValor.addEventListener('click', function() {
+        const novoValor = parseInt(valorCustom.value);
+        if (novoValor && novoValor >= 10) {
+            valorSelecionado = novoValor;
+            valorDisplay.textContent = `R$ ${novoValor}`;
+            valorPersonalizado.style.display = 'none';
+            valorCustom.value = '';
+        } else {
+            alert('Por favor, digite um valor mínimo de R$ 10');
+        }
+    });
+}
+
+// Alternar campos de pagamento
+if (pagamentoOpcoes) {
+    pagamentoOpcoes.forEach(opcao => {
+        opcao.addEventListener('change', function() {
+            if (this.value === 'cartao') {
+                dadosCartao.style.display = 'block';
+            } else {
+                dadosCartao.style.display = 'none';
+            }
+        });
+    });
+}
+
+// Máscaras de entrada
+const cpfInput = document.getElementById('cpf');
+const telefoneInput = document.getElementById('telefone');
+const numeroCartaoInput = document.getElementById('numero-cartao');
+const validadeInput = document.getElementById('validade');
+
+// Máscara CPF
+if (cpfInput) {
+    cpfInput.addEventListener('input', function() {
+        let value = this.value.replace(/\D/g, '');
+        if (value.length <= 11) {
+            value = value.replace(/(\d{3})(\d)/, '$1.$2');
+            value = value.replace(/(\d{3})(\d)/, '$1.$2');
+            value = value.replace(/(\d{3})(\d{1,2})$/, '$1-$2');
+            this.value = value;
+        }
+    });
+}
+
+// Máscara Telefone
+if (telefoneInput) {
+    telefoneInput.addEventListener('input', function() {
+        let value = this.value.replace(/\D/g, '');
+        if (value.length <= 11) {
+            value = value.replace(/(\d{2})(\d)/, '($1) $2');
+            value = value.replace(/(\d{5})(\d)/, '$1-$2');
+            this.value = value;
+        }
+    });
+}
+
+// Máscara Cartão
+if (numeroCartaoInput) {
+    numeroCartaoInput.addEventListener('input', function() {
+        let value = this.value.replace(/\D/g, '');
+        if (value.length <= 16) {
+            value = value.replace(/(\d{4})(\d)/, '$1 $2');
+            value = value.replace(/(\d{4}) (\d{4})(\d)/, '$1 $2 $3');
+            value = value.replace(/(\d{4}) (\d{4}) (\d{4})(\d)/, '$1 $2 $3 $4');
+            this.value = value;
+        }
+    });
+}
+
+// Máscara Validade
+if (validadeInput) {
+    validadeInput.addEventListener('input', function() {
+        let value = this.value.replace(/\D/g, '');
+        if (value.length <= 4) {
+            value = value.replace(/(\d{2})(\d)/, '$1/$2');
+            this.value = value;
+        }
+    });
+}
+
+// Submit do formulário
+if (formDoacao) {
+    formDoacao.addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        if (valorSelecionado <= 0) {
+            alert('Por favor, selecione um valor para doação');
+            return;
+        }
+
+        // Validações básicas
+        const nome = document.getElementById('nome').value;
+        const email = document.getElementById('email').value;
+        const cpf = document.getElementById('cpf').value;
+        const termos = document.getElementById('termos').checked;
+
+        if (!nome || !email || !cpf || !termos) {
+            alert('Por favor, preencha todos os campos obrigatórios e aceite os termos');
+            return;
+        }
+
+        // Simular processamento
+        alert(`Doação de R$ ${valorSelecionado} processada com sucesso! Obrigado por sua contribuição.`);
+        fecharModal();
+        formDoacao.reset();
+        valorSelecionado = 0;
+    });
+}

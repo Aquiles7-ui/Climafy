@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+    <title>Notícias</title>
+    <link rel="stylesheet" href="../css/noticias.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="header-content">
+        <header class="header">
+            <img src="../images/logoclimafyalt.png" alt="Climafy">
+            <nav class="navbar">
+                <a href="../index.html">HOME</a>
+                <a href="../pages/instituicoes.html" target="_self">INSTITUIÇÕES</a>
+                <a href="../pages/trabalho.html" target="_self">TRABALHO</a>
+                <a href="../pages/noticias.html" target="_self">NOTÍCIAS</a>
+                <a href="../pages/doacoes.html" target="_self">DOAÇÕES</a>
+                <a href="../pages/sobre.html">SOBRE</a>
+            </nav>
+            <button class="btn_promo" type="button"> 
+                <a href="../pages/landing.html"><span class="promotion">PROMOÇÃO</span></a>
+            </button>
+        </header>
+    </div>
+    <div class="inicio"></div>
+    <section class="title">
+        <h2>ÚLTIMAS NOTÍCIAS</h2>
+        <div class="linha"></div>
+        <div class="hidden">
+            <div class="grid-container">
+                <article class="noticias">
+                    <img src="../images/belem.jpg" alt="Belém">
+                    <h3>Belém é escolhida para projeto nacional que busca eliminar circulação de plásticos de uso único
+                    </h3>
+                    <button class="btn"><a
+                            href="https://www.belemnegocios.com/post/belem-e-escolhida-para-projeto-nacional-que-busca-eliminar-circulacao-de-plasticos-de-uso-unico"
+                            target="_blank">SAIBA MAIS</a></button>
+                </article>
+                <article class="noticias">
+                    <img src="../images/extremoz.jpg" alt="Extremoz">
+                    <h3>Praias de três cidades do RN estão entre as mais poluídas por plástico no Brasil</h3>
+                    <buttom class="btn">
+                        <a href="https://saibamais.jor.br/2024/09/tres-cidades-do-rn-estao-entre-as-mais-poluidas-por-plastico-no-brasil/"
+                            target="_blank">
+                            SAIBA MAIS</a>
+                    </buttom>
+                </article>
+                <article class="noticias">
+                    <img src="../images/monguaga.jpg" alt="Mongagua">
+                    <h3>Mongaguá e São Vicente Lideram Ranking de Praias Mais Poluídas por Plásticos no Brasil</h3>
+                    <buttom class="btn">
+                        <a href="https://aparasliberdade.com.br/mongagua-e-sao-vicente-lideram-ranking-de-praias-mais-poluidas-por-plasticos-no-brasil/"
+                            target="_blank">
+                            SAIBA MAIS</a>
+                    </buttom>
+                </article>
+                <article class="noticias">
+                    <img src="../images/sao vicente.jpg" alt="São Vicente">
+                    <h3>Rio do litoral de SP é o segundo mais poluído por microplásticos do mundo, diz estudo</h3>
+                    <button class="btn">
+                        <a href="https://g1.globo.com/sp/santos-regiao/noticia/2025/02/25/rio-do-litoral-de-sp-e-o-segundo-mais-poluido-por-microplasticos-do-mundo-diz-estudo.ghtml"
+                            target="_blank">SAIBA
+                            MAIS</a></button>
+                </article>
+            </div>
+        </div>
+    </section>
+</body>
+<script src="../scroll.js"></script>
+
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instituições</title>
+    <link rel="stylesheet" href="../css/instituicoes.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="../scripts.js"></script>
+</head>
+
+
+<body>
+    <div class="header-content">
+        <header class="header">
+            <img src="../images/logoclimafyalt.png" alt="Climafy">
+            <nav class="navbar">
+                <a href="../index.html">HOME</a>
+                <a href="../pages/instituicoes.html" target="_self">INSTITUIÇÕES</a>
+                <a href="../pages/trabalho.html" target="_self">TRABALHO</a>
+                <a href="../pages/noticias.html" target="_self">NOTÍCIAS</a>
+                <a href="../pages/doacoes.html" target="_self">DOAÇÕES</a>
+                <a href="../pages/sobre.html" target="_self">SOBRE</a>
+            </nav>
+            <button class="btn_promo" type="button"> 
+                <a href="../pages/landing.html"><span class="promotion">PROMOÇÃO</span></a>
+            </button>
+        </header>
+    </div>
+    <section class="hidden">
+        <div class="content-title">
+            <h2> FILIAIS PELO BRASIL</h2>
+            <div class="linha"></div>
+            <p>A Climafy é uma organização não governamental comprometida com a preservação do meio ambiente, o
+                desenvolvimento
+                sustentável e a educação ecológica. Desde sua fundação, expandimos nossas ações para diversas regiões do
+                país,
+                levando conhecimento, projetos socioambientais e soluções sustentáveis a comunidades urbanas, rurais e
+                tradicionais.</p>
+        </div>
+    </section>
+    <section class="hidden">
+        <div class="mapas">
+            <div class="sedes">
+                <button class="btn_map"
+                    data-location="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3656.935214251949!2d-46.6603550850218!3d-23.56495698467643!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c945ea1df7%3A0x8b9e857df4a6adf0!2sAv.%20Paulista%2C%201578%20-%20Bela%20Vista%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2001310-200!5e0!3m2!1sen!2sbr!4v1652988820081!5m2!1sen!2sbr">SÃO
+                    PAULO</button>
+                <button class="btn_map"
+                    data-location="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3834.0350535958934!2d-47.864850685103616!3d-15.798380326234323!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x935a309517f0cb9f%3A0xafe0f4d8ab0cd660!2sEsplanada%20dos%20Minist%C3%A9rios!5e0!3m2!1sen!2sbr!4v1652988901401!5m2!1sen!2sbr">BRASÍLIA</button>
+                <button class="btn_map"
+                    data-location="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3763.402911030009!2d-43.938822285041336!3d-19.93158048659782!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xa6904b3c85ef7d%3A0x36f65c76041c1bb!2sPra%C3%A7a%20da%20Liberdade%2C%20Belo%20Horizonte%20-%20MG!5e0!3m2!1sen!2sbr!4v1652988971811!5m2!1sen!2sbr">BELO
+                    HORIZONTE</button>
+                <button class="btn_map"
+                    data-location="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3457.7792902175095!2d-51.2296631850203!3d-30.0277089818915!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95199cd25f8f1a2f%3A0x226cfe8d0f80d340!2sMercado%20P%C3%BAblico%20Central!5e0!3m2!1sen!2sbr!4v1652989032603!5m2!1sen!2sbr">PORTO
+                    ALEGRE</button>
+            </div>
+            <iframe id="search" class="google-maps"
+                src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d30003.92067757341!2d-43.9189504!3d-19.945881599999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1spt-BR!2sbr!4v1748304687481!5m2!1spt-BR!2sbr"
+                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+        </div>
+    </section>
+
+
+
+
+
+
+</body>
+<script src="../scroll.js"></script>
+
+
+</html>

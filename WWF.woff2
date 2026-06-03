@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0 maximum-scale=1.0">
+    <title>Gestão de resíduos - RS</title>
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+            text-decoration: none;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        @font-face {
+            font-family: 'WWF';
+            src: url('../WWF_Font/Fonts/Web_Fonts/WOFF/WWF.woff') format('truetype');
+        }
+
+        html {
+            font-size: 62.5%;
+        }
+
+        :root {
+            --main-color: #F07D00;
+            --secundary-color: #00728F;
+            --font-family: 'WWF';
+        }
+
+        .hidden {
+            opacity: 0;
+            transition: all 1s ease;
+            transform: translateX(-100%);
+            filter: blur(15px);
+        }
+
+        .show {
+            opacity: 1;
+            transition: all 1s ease;
+            transform: translateX(0);
+            filter: blur(0px);
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            background-color: white;
+            align-items: center;
+            padding-left: 3rem;
+            top: 0;
+            left: 0;
+            box-shadow: 2px 2px rgba(0, 0, 0, 0.1);
+            position: fixed;
+            width: 100%;
+            height: 100px;
+            gap: 6rem;
+            z-index: 1000;
+        }
+
+        .navbar {
+            align-items: center;
+            gap: 3rem;
+            display: flex;
+        }
+
+        .navbar a {
+            font-size: 4rem;
+            color: black;
+            letter-spacing: 1;
+            font-weight: 550;
+            font-family: var(--font-family);
+        }
+
+        .navbar a:hover {
+            transform: scale(1.1);
+            transition: all 0.3s ease;
+            color: var(--main-color);
+        }
+
+        .btn_promo {
+            display: flex;
+            margin-left: auto;
+            background-color: var(--main-color);
+            border: none;
+            height: 100px;
+            align-items: center;
+            padding: 2rem;
+            font-size: 4rem;
+            color: white;
+            cursor: pointer;
+            font-family: 'WWF';
+            letter-spacing: 1px;
+        }
+
+        .btn_promo:hover {
+            /* transform: scale(1.1); lembrar de testar qual o melhor estilo pro btn */
+            transition: all 0.3s ease;
+            background-color: var(--secundary-color);
+            height: 100px;
+        }
+
+        .promotion {
+            font-weight: 550;
+        }
+
+        .header img {
+            height: 110px;
+            display: flex;
+            cursor: pointer;
+        }
+        h2 {
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 2.4rem;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        h3 {
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 2.4rem;
+            text-align: left;
+            margin: 20px;
+        }
+
+        p {
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 2rem;
+            text-align: left;
+            margin: 20px;
+        }
+
+        .header-content {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 10;
+        }
+        body{
+            margin: 0;
+            padding-top: 150px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .climafyRS{
+            scale: 100%;
+        }
+        figure{
+            text-align: center;
+        }
+
+    </style>
+</head>
+
+<body>
+    <div class="header-content">
+        <header class="header">
+            <img src="../images/logoclimafyalt.png" alt="Climafy">
+            <nav class="navbar">
+                <a href="../index.html">HOME</a>
+                <a href="../Climafyworkspace/pages/instituicoes.html" target="_self">INSTITUIÇÕES</a>
+                <a href="../Climafyworkspace/pages/trabalho.html" target="_self">TRABALHO</a>
+                <a href="../Climafyworkspace/pages/noticias.html" target="_self">NOTÍCIAS</a>
+                <a href="../Climafyworkspace/pages/doacoes.html" target="_self">DOAÇÕES</a>
+            </nav>
+            <button class="btn_promo" type="button"><span class="promotion">PROMOÇÃO</span></button>
+        </header>
+    </div>
+    <h2><i>GESTÃO DE RESÍDUOS E PROGRAMA DE ECONOMIA CIRCULAR - RS</i></h2>
+    <p>A Climafy de Porto Alegre, Rio Grande do Sul, é uma empresa que atua na gestão de resíduos e no programa de economia
+        circular. Com o objetivo de promover a sustentabilidade e reduzir o impacto ambiental, a Climafy implementa soluções
+        inovadoras para o gerenciamento eficiente de resíduos sólidos urbanos e industriais.</p>
+        <figure class="climafyRS">
+            <img src="../images/Climafy-RS.png" alt="Climafy RS">
+        </figure>
+        <footer>
+            <h3>INFORMAÇÕES ADICIONAIS</h3>
+            <p>Telefone: 8080-4040</p>
+            <p>Endereço: Avenida Sol Nascente, 320 – Bairro Vista Alegre, Porto Alegre - RS</p>
+        </footer>
+</body>
+
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+    <title>Climafy</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+    <div class="header-content">
+        <header class="header">
+            <img src="images/logoclimafyalt.png" alt="Climafy">
+            <nav class="navbar">
+                <a href="../index.html">HOME</a>
+                <a href="../pages/instituicoes.html" target="_self">INSTITUIÇÕES</a>
+                <a href="../pages/trabalho.html" target="_self">TRABALHO</a>
+                <a href="../pages/noticias.html" target="_self">NOTÍCIAS</a>
+                <a href="../pages/doacoes.html" target="_self">DOAÇÕES</a>
+                <a href="../pages/sobre.html" target="_self">SOBRE</a> 
+            </nav>
+            <button class="btn_promo" type="button"> 
+                <a href="../pages/landing.html"><span class="promotion">PROMOÇÃO</span></a>
+            </button>
+        </header>
+    </div>
+    
+    <section id="home" class="inicio">
+    </section>
+    
+    <section class="sobre-nos">
+        <div>
+            <h2>SOBRE NÓS</h2>
+        </div>
+        <div class="linha"></div>
+    </section>
+    
+    <section class="hidden">
+        <div class="content-missao">
+            <div>
+                <h3>NOSSA MISSÃO</h3>
+                <p>A <b>Climafy</b> é uma ONG (Organização Não Governamental) e sua missão principal é enfatizar a importância de conter a degradação do meio ambiente para que
+                    tenhamos no futuro no qual as pessoas vivam em harmonia com a natureza. Acreditamos que isso aconteça
+                    através de três pilares importantes. Com a conservação da biodiversidade, a sustentabilidade dos recursos naturais
+                    renováveis, assim como, redução de poluição e desperdício.</p>
+            </div>
+            <div>
+                <img class="arara" src="images/verde.jpg">
+            </div>
+        </div>
+    </section>
+    
+    <div class="hidden" id="separador"></div>
+    
+    <section class="hidden">
+        <div class="content-mascote">
+            <div>
+                <img class="arara" src="images/arara2.avif">
+            </div>
+            <div>
+                <h3>NOSSO MASCOTE</h3>
+                <p>O nosso mascote é um papagaio, pois o Brasil abriga um grande número de espécies de papagaios, sendo o
+                    país com maior diversidade desta ave no mundo. Os papagaios desempenham um papel importante nos
+                    ecossistemas, auxiliando na dispersão de sementes e frutas, e sendo uma fonte de alimento para outros
+                    animais, além de serem uma fonte de alimento para predadores como grandes felinos e serpentes,
+                    contribuindo para a dinâmica da cadeia alimentar. A preservação dos papagaios e seus habitats é
+                    fundamental para manter a biodiversidade e a saúde dos ecossistemas em que vivem.</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="scroll.js"></script>
+
+</body>
+
+</html>

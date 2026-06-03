@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0,maximum-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/landing.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body background="../images/promocao.jpg">
+
+    <div class="header-content">
+        <header class="header">
+            <img src="../images/logoclimafyalt.png" alt="Climafy">
+            <nav class="navbar">
+                <a href="../index.html">HOME</a>
+                <a href="../pages/instituicoes.html" target="_self">INSTITUIÇÕES</a>
+                <a href="../pages/trabalho.html" target="_self">TRABALHO</a>
+                <a href="../pages/noticias.html" target="_self">NOTÍCIAS</a>
+                <a href="../pages/doacoes.html" target="_self">DOAÇÕES</a>
+                <a href="../pages/sobre.html" target="_self">SOBRE</a>
+            </nav>
+            <button class="btn_promo" type="button"> 
+                <a href="../pages/landing.html"><span class="promotion">PROMOÇÃO</span></a>
+            </button>
+        </header>
+    </div> 
+
+    <section class="arara">
+
+    </section>
+
+    <h1> PROMOÇÃO! </h1>
+
+    <p>Os cinco maiores valores doados no mês de Julho irão concorrer ao sorteio de uma diária no hotel
+        Arara Azul na Serra do Cipó em Minas Gerais para ser utlizada até 31 de Dezembro/2025.</p>
+
+    <h2>Faça sua doação e concorra!</h2>
+
+    <section class="botoes">
+    <button class="btn_doar" type="button">
+       <a href="../pages/doacoes.html"><span class="doar">DOAR</span></a>
+        </button>&nbsp&nbsp&nbsp&nbsp
+
+    
+
+   
+    <button class="btn_voltar" type="button">
+       <a href="../index.html"><span class="voltar">VOLTAR</span></a>
+        </button>&nbsp&nbsp&nbsp&nbsp
+
+    </section>
+
+
+
+
+</body>
+
+</html>
